@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pradeep S | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: #e6e6fa;
+        color: #111;
+        scroll-behavior: smooth;
+        padding-top: 70px;
+    }
+
+    .top-right-nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: #000;
+        padding: 15px 40px;
+        z-index: 9999;
+        display: flex;
+        justify-content: flex-end;
+        gap: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .top-right-nav a {
+        background-color: transparent;
+        color: #a35acd;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 10px 20px;
+        border-radius: 8px;
+        transition: background 0.3s ease, transform 0.2s;
+    }
+
+    .top-right-nav a:hover {
+        background-color: #222;
+        transform: scale(1.05);
+    }
+
+    header {
+        text-align: center;
+        padding: 100px 20px 40px;
+        background: #a35acd;
+        color: #fff;
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+    }
+
+    .profile-pic {
+        width: 350px;
+        height: 350px;
+        object-fit: cover;
+        border-radius: 50%;
+        background: #fff;
+        padding: 3px;
+        box-shadow:
+            0 0 15px #fff,
+            0 0 25px #a35acd,
+            0 0 35px #a35acd,
+            0 0 45px #a35acd;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .profile-pic:hover {
+        transform: scale(1.01);
+        box-shadow:
+            0 0 20px #fff,
+            0 0 30px #ff4ff688,
+            0 0 40px #ff4ff688,
+            0 0 60px #ff4ff688;
+    }
+
+    .container {
+        padding: 60px 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    section,
+    .block {
+        background: #fff;
+        padding: 50px 30px;
+        margin: 60px 0;
+        border-radius: 20px;
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    section:hover {
+        transform: scale(1.01);
+        box-shadow: 0 0 35px rgba(255, 0, 0, 0.15);
+    }
+
+    h2 {
+        color: #a35acd;
+        text-align: center;
+        font-size: 2.2em;
+        margin-bottom: 25px;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    li {
+        background: #cfcfe6;
+        margin: 10px 0;
+        padding: 12px;
+        border-radius: 8px;
+        transition: background 0.3s, transform 0.3s;
+    }
+
+    li:hover {
+        background: #bfbfdc;
+        transform: scale(1.05);
+    }
+
+    a {
+        color: #a35acd;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    #about p, #skills p, #projects p, #contact p {
+        font-size: 1.2em;
+        line-height: 1.8;
+        color: #333;
+        text-align: justify;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #000;
+        color: #fff;
+        font-size: 0.9em;
+        margin-top: 40px;
+    }
+
+    .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeInUp 1s forwards;
+    }
+
+    @keyframes fadeInUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @media (max-width: 600px) {
+        header h1 {
+            font-size: 2em;
+        }
+
+        .top-right-nav {
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .top-right-nav a {
+            font-size: 0.9em;
+            padding: 8px 16px;
+        }
+
+        .profile-pic {
+            width: 200px;
+            height: 200px;
+        }
+
+        section {
+            padding: 30px 20px;
+        }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <div class="nav-bar">
+    <nav class="top-right-nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <img src="pradeep.jpg" alt="Pradeep S" class="profile-pic" />
+    <h1>Heyy! I am Pradeep S</h1>
+    <p>Graphic Designer & Video Editor</p>
+  </header>
+
+  <!-- Content Container -->
+  <div class="container">
+    <!-- About Section -->
+    <section id="about" class="fade-in block">
+      <h2>About Me!</h2>
+      <p>
+        I'm Pradeep S, a passionate Graphic Designer and Video Editor. I love creating engaging visual content, editing reels, and enhancing images using Lightroom. My goal is to bring creative ideas to life with design and motion.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="fade-in block">
+      <h2>Skills</h2>
+      <ul>
+        <li>Graphic Designing</li>
+        <li>Video Editing</li>
+        <li>Photo Editing</li>
+      </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="fade-in block">
+      <h2>Projects</h2>
+      <p>Instagram reels, Paid Video Edits</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="fade-in block">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:spradeep2686@gmail.com">spradeep2686@gmail.com</a></p>
+      <p>Phone: <a href="tel:8072507148">8072507148</a></p>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Pradeep S. All rights reserved.</p>
+  </footer>
+</body>
+</html>
